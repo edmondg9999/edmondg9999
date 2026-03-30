@@ -1,4 +1,4 @@
-## Hi there 👋
+## 안녕하세요. 백엔드 개발자 지망생 황성재입니다 👋
 
 <!--
 **edmondg9999/edmondg9999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
